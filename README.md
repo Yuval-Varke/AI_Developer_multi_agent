@@ -2,6 +2,10 @@
 
 An autonomous Python software development workflow built with **LangChain** (`create_agent` and `@tool`), **Mistral AI** (`mistral-medium-latest`), and **Python `subprocess` execution**. A **Team Lead Agent** coordinates specialized **Planner**, **Coder**, and **Tester** agents wrapped as LangChain tools to break down tasks, write Python code, generate test cases, and execute code to verify results.
 
+
+<img width="2816" height="1536" alt="AI_Developer_Multi_Agent Architecture Diagram" src="https://github.com/user-attachments/assets/a1623ab2-6a22-4112-bba0-65b301893c8b" />
+
+
 ---
 
 ## Overview
